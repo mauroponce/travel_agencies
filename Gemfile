@@ -66,7 +66,7 @@ group :development do
 end
 
 group :test do
-  gem "webmock", "~> 3.26"
+  gem "webmock", "~> 4.1"
 end
 
 # Parse uploaded PDFs before sending them to Gemini.
